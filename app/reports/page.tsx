@@ -318,6 +318,9 @@ export default function ReportsPage() {
         </div>
 
         <div style={s.btnRow}>
+          <a href="/reports/yearly" style={{ ...s.btnGhost, textDecoration: "none" }}>
+            أكثر 50 مواظبة في السنة
+          </a>
           <button onClick={() => setMonthOffset((v) => v - 1)} style={s.btnGhost} type="button">
             <span style={s.btnIcon}>➡</span> الشهر السابق
           </button>
